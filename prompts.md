@@ -14,4 +14,8 @@
 
 ---------------------------------------------------------------
 
-| 3a | 
+| 3 | Crea el docker-compose.yml y un .env.example con *todo lo exigido en el enunciado* | Lo creó bien | Comprobé que estuviese todo correcto y sí lo estaba |
+
+---------------------------------------------------------------
+
+| 4 | Valida el docker-compose.yml con docker compose config -q y, si es correcto, levanta el proyecto con docker compose up -d. Después muestra docker compose ps. | Lo ha validado, levantado y mostrado el docker compose ps | No he hecho nada |
