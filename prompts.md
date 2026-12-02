@@ -33,3 +33,7 @@
 | 7a | Este es el error que da RomM. Diagnostica la causa y dime cómo solucionarlo sin perder datos. No ejecutes nada | Me propuso una solución dividida en tres fases para arreglar el error | Hice los comandos necesarios para ejecutar la solución y comprobé que lo que me había dicho el agente era correcto |
 
 | 7b | Este es el error al levantar el proyecto. Diagnostica la causa y dime cómo solucionarlo. No ejecutes nada | Me propuso una solución | Me propuso una solución dividida en 4 fases para arreglar el error | El agente acertó en que el puerto 8095 estaba ocupado, pero no identificó quién lo ocupaba, por lo que lo comprobé con docker ps --filter publish=8095, que mostró el contenedor "ocupa". Lo borré con docker rm -f ocupa, levanté RomM y funciona: los contenedores están Up y el heartbeat responde |
+
+---------------------------------------------------------------
+
+| 8 | Crea README.md con requisitos, variables del .env, puesta en marcha, comprobaciones, primer uso, dónde quedan los datos, registros y cómo parar y limpiar | Generó un README.md bastante completo | Lo revisé, borré todo con down -v y redesplegué siguiendo solo el README. Funcionó, pero acorté las comprobaciones porque sacaban demasiada salida y vi que no avisa de esperar a que RomM arranque |
